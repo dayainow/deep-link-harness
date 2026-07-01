@@ -1,0 +1,42 @@
+{
+  "name": "deep-link-harness",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Deep link, Universal Link, and App Link route validation harness",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "deep-link-harness": "./bin/deep-link-harness.mjs"
+  },
+  "files": [
+    "dist",
+    "bin",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "clean": "rm -rf dist",
+    "test": "npm run build && node test/run-tests.mjs"
+  },
+  "keywords": [
+    "deep-link",
+    "universal-link",
+    "app-link",
+    "expo",
+    "react-native",
+    "harness"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dayainow/deep-link-harness.git"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.5.0"
+  },
+  "engines": {
+    "node": "^18 || ^20 || >=22"
+  },
+  "license": "MIT"
+}
